@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GWVPO 2027 Animated Logo</title>
+    <title>GWVPO 2027 Bunny Overlay</title>
 
     <style>
         * {
@@ -23,8 +23,8 @@
 
         body {
             display: flex;
-            align-items: center;
             justify-content: center;
+            align-items: center;
         }
 
         video {
@@ -41,7 +41,7 @@
 
 <body>
     <video autoplay loop muted playsinline preload="auto" disablepictureinpicture>
-        <source src="./Bunny-2027-Transparent(1).webm" type="video/webm">
+        <source src="./Bunny-2027-Transparent.webm" type="video/webm">
     </video>
 </body>
 </html>
